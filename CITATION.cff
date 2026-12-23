@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Apollo 8 and the flash over Lop Nur"
+message: "If you use this work, please cite it. The flash itself was found by @nitarshan."
+type: software
+authors:
+  - family-names: Bulybenko
+    given-names: Viktor
+date-released: 2026-12-23
+license: MIT

@@ -1,0 +1,8 @@
+# raw scans and 16-bit crops are too big for git
+*.tif
+*.tiff
+data/raw/
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
